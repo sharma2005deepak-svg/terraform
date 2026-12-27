@@ -2,7 +2,7 @@
 # The S3 bucket and DynamoDB lock table must exist before `terraform init`.
 terraform {
   backend "s3" {
-    bucket         = "REPLACE-WITH-YOUR-GLOBALLY-UNIQUE-BUCKET"
+    bucket         = "terraform-tfstate-bucket-2612"
     key            = "vpc-project/terraform.tfstate"
     region         = "ap-south-1"
     encrypt        = true
