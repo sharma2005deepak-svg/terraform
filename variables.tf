@@ -62,7 +62,7 @@ variable "allowed_ssh_cidr" {
   default     = null
 
   validation {
-    condition     = var.allowed_ssh_cidr == null ? true : can(cidrnetmask(var.allowed_ssh_cidr))
+    condition = var.allowed_ssh_cidr == null ? true : can(cidrnetmask(var.allowed_ssh_cidr))
     error_message = "allowed_ssh_cidr must be a valid IPv4 CIDR or null."
   }
 }
